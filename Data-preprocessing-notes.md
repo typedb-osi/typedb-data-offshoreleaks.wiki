@@ -8,7 +8,7 @@
         * in 7183 of these, the role player is in the intermediaries
             * 1186 intermediaries play `is_officer` 50487 times in total
                 *   these make up 1116 out of the 1139 (mentioned above) that appear in both the `officer` and `intermediary` tables
-        * the remaining 3 cases are accounted for by 1 `org_entity`
+        * the remaining 3 cases are accounted for by 1 `org_entity` with `id` 1099616
     * all officers that play `is_intermediary` also occur in the `intermediary` table, while 70 intermediaries that play `is_officer` do NOT occur in the `officer` table
 
 ## Solutions 
